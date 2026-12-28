@@ -1,0 +1,17 @@
+com/biblioteca/view/UtenteEditDialogController.class
+com/biblioteca/view/RootLayoutController.class
+com/biblioteca/view/PrestitiOverviewController$1.class
+com/biblioteca/model/Libro.class
+com/biblioteca/MainApp.class
+com/biblioteca/view/PrestitiOverviewController.class
+com/biblioteca/view/UtentiOverviewController.class
+module-info.class
+com/biblioteca/model/Prestito.class
+com/biblioteca/view/PrestitiOverviewController$2.class
+com/biblioteca/util/DateUtil.class
+com/biblioteca/view/ReportOverviewController.class
+com/biblioteca/model/BibliotecaWrapper.class
+com/biblioteca/view/LibriOverviewController$1.class
+com/biblioteca/view/LibroEditDialogController.class
+com/biblioteca/view/LibriOverviewController.class
+com/biblioteca/model/Utente.class

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="18.0" prefWidth="440.0" stylesheets="@../css/style.css"
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.biblioteca.view.UtenteEditDialogController">
+    <padding>
+        <Insets top="24" right="28" bottom="24" left="28"/>
+    </padding>
+
+    <VBox spacing="2.0">
+        <Label text="Scheda Utente" styleClass="page-title"/>
+        <Label text="Inserisci o aggiorna i dati dell'iscritto" styleClass="muted-label"/>
+    </VBox>
+
+    <VBox styleClass="card">
+        <GridPane hgap="12" vgap="14">
+            <columnConstraints>
+                <ColumnConstraints minWidth="105" prefWidth="115"/>
+                <ColumnConstraints hgrow="ALWAYS" prefWidth="240"/>
+            </columnConstraints>
+
+            <Label text="ID Tessera:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="idField" promptText="es. U001" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Nome:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="nomeField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Cognome:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <TextField fx:id="cognomeField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+            <Label text="Email:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <TextField fx:id="emailField" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+            <Label text="Telefono:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+            <TextField fx:id="telefonoField" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+        </GridPane>
+    </VBox>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Annulla" onAction="#handleCancel" cancelButton="true" styleClass="btn-secondary"/>
+        <Button text="Salva Utente" onAction="#handleOk" defaultButton="true" styleClass="btn-primary"/>
+    </HBox>
+</VBox>

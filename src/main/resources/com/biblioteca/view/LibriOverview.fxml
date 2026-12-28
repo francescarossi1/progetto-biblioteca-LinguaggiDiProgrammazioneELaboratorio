@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="16.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.biblioteca.view.LibriOverviewController">
+    <padding>
+        <Insets top="24" right="28" bottom="24" left="28"/>
+    </padding>
+
+    <!-- Intestazione -->
+    <VBox spacing="2.0">
+        <Label text="Catalogo Libri" styleClass="page-title"/>
+        <Label text="Cerca, aggiungi, modifica o rimuovi i volumi della biblioteca" styleClass="muted-label"/>
+    </VBox>
+
+    <!-- Toolbar superiore -->
+    <HBox spacing="10.0" alignment="CENTER_LEFT" styleClass="card">
+        <TextField fx:id="txtRicerca" promptText="Cerca per ISBN, titolo, autore o genere..." prefWidth="320.0"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="+ Nuovo Libro" onAction="#handleNewLibro" styleClass="btn-primary"/>
+        <Button text="Modifica" onAction="#handleEditLibro" styleClass="btn-secondary"/>
+        <Button text="Elimina" onAction="#handleDeleteLibro" styleClass="btn-danger"/>
+    </HBox>
+
+    <!-- Tabella centrale -->
+    <VBox styleClass="card" VBox.vgrow="ALWAYS">
+        <TableView fx:id="tabellaLibri" VBox.vgrow="ALWAYS">
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+            </columnResizePolicy>
+            <columns>
+                <TableColumn fx:id="colIsbn" text="ISBN" prefWidth="130"/>
+                <TableColumn fx:id="colTitolo" text="Titolo" prefWidth="220"/>
+                <TableColumn fx:id="colAutore" text="Autore" prefWidth="160"/>
+                <TableColumn fx:id="colAnno" text="Anno" prefWidth="75"/>
+                <TableColumn fx:id="colGenere" text="Genere" prefWidth="115"/>
+                <TableColumn fx:id="colDisponibile" text="Stato" prefWidth="105"/>
+            </columns>
+        </TableView>
+    </VBox>
+</VBox>

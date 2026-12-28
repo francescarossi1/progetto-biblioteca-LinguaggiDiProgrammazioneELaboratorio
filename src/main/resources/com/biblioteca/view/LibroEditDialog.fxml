@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="18.0" prefWidth="440.0" stylesheets="@../css/style.css"
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.biblioteca.view.LibroEditDialogController">
+    <padding>
+        <Insets top="24" right="28" bottom="24" left="28"/>
+    </padding>
+
+    <VBox spacing="2.0">
+        <Label text="Scheda Libro" styleClass="page-title"/>
+        <Label text="Compila i campi per salvare il volume" styleClass="muted-label"/>
+    </VBox>
+
+    <VBox styleClass="card">
+        <GridPane hgap="12" vgap="14">
+            <columnConstraints>
+                <ColumnConstraints minWidth="105" prefWidth="115"/>
+                <ColumnConstraints hgrow="ALWAYS" prefWidth="240"/>
+            </columnConstraints>
+
+            <Label text="Codice ISBN:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="isbnField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Titolo:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="titoloField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Autore:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <TextField fx:id="autoreField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+            <Label text="Anno Pubbl.:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <TextField fx:id="annoField" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+            <Label text="Genere:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+            <TextField fx:id="genereField" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+        </GridPane>
+    </VBox>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Annulla" onAction="#handleCancel" cancelButton="true" styleClass="btn-secondary"/>
+        <Button text="Salva Libro" onAction="#handleOk" defaultButton="true" styleClass="btn-primary"/>
+    </HBox>
+</VBox>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="16.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.biblioteca.view.ReportOverviewController">
+    <padding>
+        <Insets top="24" right="28" bottom="24" left="28"/>
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="15.0">
+        <VBox spacing="2.0">
+            <Label text="Reportistica Biblioteca" styleClass="page-title"/>
+            <Label text="Panoramica scadenze e volumi disponibili" styleClass="muted-label"/>
+        </VBox>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Aggiorna Report" onAction="#aggiornaDati" styleClass="btn-primary"/>
+    </HBox>
+
+    <TabPane tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+        <tabs>
+            <Tab text="Libri in Prestito">
+                <content>
+                    <VBox spacing="12.0">
+                        <padding>
+                            <Insets top="14" right="0" bottom="0" left="0"/>
+                        </padding>
+
+                        <HBox spacing="10.0" alignment="CENTER_LEFT" styleClass="card">
+                            <Button text="Scadenza ↑ Crescente" onAction="#handleOrdinaScadenzaAsc" styleClass="btn-secondary"/>
+                            <Button text="Scadenza ↓ Decrescente" onAction="#handleOrdinaScadenzaDesc" styleClass="btn-secondary"/>
+                            <Region HBox.hgrow="ALWAYS"/>
+                            <Label fx:id="totalePrestitiLabel" style="-fx-font-weight: bold; -fx-text-fill: #4F46E5;"/>
+                        </HBox>
+
+                        <VBox styleClass="card" VBox.vgrow="ALWAYS">
+                            <TableView fx:id="prestitiTable" VBox.vgrow="ALWAYS">
+                                <columnResizePolicy>
+                                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                                </columnResizePolicy>
+                                <columns>
+                                    <TableColumn fx:id="isbnPrestitoCol" text="ISBN Libro" prefWidth="130"/>
+                                    <TableColumn fx:id="titoloPrestitoCol" text="Titolo Libro" prefWidth="230"/>
+                                    <TableColumn fx:id="utentePrestitoCol" text="Utente" prefWidth="190"/>
+                                    <TableColumn fx:id="dataInizioCol" text="Data Inizio" prefWidth="120"/>
+                                    <TableColumn fx:id="dataScadenzaCol" text="Scadenza Prevista" prefWidth="140"/>
+                                </columns>
+                            </TableView>
+                        </VBox>
+                    </VBox>
+                </content>
+            </Tab>
+
+            <Tab text="Libri Disponibili">
+                <content>
+                    <VBox spacing="12.0">
+                        <padding>
+                            <Insets top="14" right="0" bottom="0" left="0"/>
+                        </padding>
+
+                        <HBox spacing="10.0" alignment="CENTER_LEFT" styleClass="card">
+                            <Label text="Elenco aggiornato dei volumi attualmente presenti in biblioteca" styleClass="muted-label"/>
+                            <Region HBox.hgrow="ALWAYS"/>
+                            <Label fx:id="totaleDisponibiliLabel" style="-fx-font-weight: bold; -fx-text-fill: #059669;"/>
+                        </HBox>
+
+                        <VBox styleClass="card" VBox.vgrow="ALWAYS">
+                            <TableView fx:id="disponibiliTable" VBox.vgrow="ALWAYS">
+                                <columnResizePolicy>
+                                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                                </columnResizePolicy>
+                                <columns>
+                                    <TableColumn fx:id="isbnDispCol" text="ISBN" prefWidth="130"/>
+                                    <TableColumn fx:id="titoloDispCol" text="Titolo" prefWidth="240"/>
+                                    <TableColumn fx:id="autoreDispCol" text="Autore" prefWidth="180"/>
+                                    <TableColumn fx:id="annoDispCol" text="Anno" prefWidth="80"/>
+                                    <TableColumn fx:id="genereDispCol" text="Genere" prefWidth="130"/>
+                                </columns>
+                            </TableView>
+                        </VBox>
+                    </VBox>
+                </content>
+            </Tab>
+        </tabs>
+    </TabPane>
+</VBox>

@@ -1,0 +1,128 @@
+{
+  "libri" : [ {
+    "isbn" : "978-8804668237",
+    "titolo" : "I promessi sposi",
+    "autore" : "Alessandro Manzoni",
+    "annoPubblicazione" : 1827,
+    "genere" : "Romanzo storico",
+    "disponibile" : true
+  }, {
+    "isbn" : "978-8807881510",
+    "titolo" : "La Divina Commedia",
+    "autore" : "Dante Alighieri",
+    "annoPubblicazione" : 1321,
+    "genere" : "Poema allegorico",
+    "disponibile" : false
+  }, {
+    "isbn" : "978-8845292613",
+    "titolo" : "Il nome della rosa",
+    "autore" : "Umberto Eco",
+    "annoPubblicazione" : 1980,
+    "genere" : "Romanzo storico",
+    "disponibile" : false
+  }, {
+    "isbn" : "978-8806219338",
+    "titolo" : "Se questo è un uomo",
+    "autore" : "Primo Levi",
+    "annoPubblicazione" : 1947,
+    "genere" : "Memorialistica",
+    "disponibile" : true
+  }, {
+    "isbn" : "978-8804668442",
+    "titolo" : "Il barone rampante",
+    "autore" : "Italo Calvino",
+    "annoPubblicazione" : 1957,
+    "genere" : "Romanzo filosofico",
+    "disponibile" : true
+  }, {
+    "isbn" : "978-8804669319",
+    "titolo" : "Il Gattopardo",
+    "autore" : "Giuseppe Tomasi di Lampedusa",
+    "annoPubblicazione" : 1958,
+    "genere" : "Romanzo storico",
+    "disponibile" : false
+  }, {
+    "isbn" : "978-8807900518",
+    "titolo" : "Il fu Mattia Pascal",
+    "autore" : "Luigi Pirandello",
+    "annoPubblicazione" : 1904,
+    "genere" : "Romanzo umoristico",
+    "disponibile" : false
+  }, {
+    "isbn" : "978-8866323129",
+    "titolo" : "L'amica geniale",
+    "autore" : "Elena Ferrante",
+    "annoPubblicazione" : 2011,
+    "genere" : "Narrativa contemporanea",
+    "disponibile" : false
+  }, {
+    "isbn" : "978-8804668985",
+    "titolo" : "Le avventure di Pinocchio",
+    "autore" : "Carlo Collodi",
+    "annoPubblicazione" : 1883,
+    "genere" : "Fiaba",
+    "disponibile" : true
+  } ],
+  "utenti" : [ {
+    "idUtente" : "001",
+    "nome" : "Francesca",
+    "cognome" : "Rossi",
+    "email" : "francesca.rossi@email.it",
+    "telefono" : "3331234567"
+  }, {
+    "idUtente" : "002",
+    "nome" : "Marco",
+    "cognome" : "Bianchi",
+    "email" : "marco.bianchi@email.it",
+    "telefono" : "3479876543"
+  }, {
+    "idUtente" : "003",
+    "nome" : "Giulia",
+    "cognome" : "Ferrari",
+    "email" : "giulia.ferrari@email.it",
+    "telefono" : "3285551234"
+  }, {
+    "idUtente" : "004",
+    "nome" : "Luca",
+    "cognome" : "Esposito",
+    "email" : "luca.esposito@email.it",
+    "telefono" : "3401122334"
+  }, {
+    "idUtente" : "005",
+    "nome" : "Chiara",
+    "cognome" : "Romano",
+    "email" : "chiara.romano@email.it",
+    "telefono" : "3397788990"
+  } ],
+  "prestiti" : [ {
+    "isbnLibro" : "978-8845292613",
+    "titoloLibro" : "Il nome della rosa",
+    "nomeUtente" : "Marco Bianchi (002)",
+    "dataInizio" : [ 2026, 12, 15 ],
+    "dataRestituzionePrevista" : [ 2027, 1, 15 ]
+  }, {
+    "isbnLibro" : "978-8804669319",
+    "titoloLibro" : "Il Gattopardo",
+    "nomeUtente" : "Giulia Ferrari (003)",
+    "dataInizio" : [ 2026, 12, 20 ],
+    "dataRestituzionePrevista" : [ 2027, 1, 20 ]
+  }, {
+    "isbnLibro" : "978-8807881510",
+    "titoloLibro" : "La Divina Commedia",
+    "nomeUtente" : "Luca Esposito (004)",
+    "dataInizio" : [ 2026, 12, 22 ],
+    "dataRestituzionePrevista" : [ 2027, 1, 22 ]
+  }, {
+    "isbnLibro" : "978-8866323129",
+    "titoloLibro" : "L'amica geniale",
+    "nomeUtente" : "Chiara Romano (005)",
+    "dataInizio" : [ 2026, 12, 24 ],
+    "dataRestituzionePrevista" : [ 2027, 1, 24 ]
+  }, {
+    "isbnLibro" : "978-8807900518",
+    "titoloLibro" : "Il fu Mattia Pascal",
+    "nomeUtente" : "Francesca Rossi (001)",
+    "dataInizio" : [ 2026, 12, 26 ],
+    "dataRestituzionePrevista" : [ 2027, 1, 26 ]
+  } ]
+}
